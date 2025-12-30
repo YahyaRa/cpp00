@@ -11,7 +11,7 @@ int main()
 
 	while (true)
 	{
-		if(check_eof())git push -u origin main
+		if(check_eof())
 				return 1;
 		std ::cout << "\nenter command: ";
 		std ::getline(std ::cin, command);
